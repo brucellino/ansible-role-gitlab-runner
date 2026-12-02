@@ -6,5 +6,5 @@ auto_install = true
 [tools]
 prek = "0.6.0"
 "pipx:ansible-core" = "2.22.1"
-"pipx:ansible" = {version = "15.0.0", pipx_args = "--include-deps --include-apps"}
+"pipx:ansible" = {version = "15.1.0", pipx_args = "--include-deps --include-apps"}
 "pipx:ansible-lint" = "26.11.1"
